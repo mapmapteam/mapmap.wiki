@@ -10,3 +10,4 @@
 ### OpenGL
 
 * [GLFW](http://www.glfw.org/)
+* [gst-plugins-gl with Qt](http://cgit.freedesktop.org/gstreamer/gst-plugins-gl/tree/tests/examples/qt)
