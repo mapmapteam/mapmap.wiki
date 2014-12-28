@@ -4,20 +4,25 @@
 * bug with the keyboard shortcuts in the output window
 * fullscreen video test image/signal
 
+* Actually install the executable!
+* .desktop file on GNU/Linux
+* Icon for GNU/Linux
+* Update README
+* MIME type
+* double click to open with mapmap!
+
 ## 0.2
 To be released today.
 
 * Update NEWS
-* Update README
-* Deprecate TODO
-* .desktop file on GNU/Linux
-* Icon for GNU/Linux
 * Debian packaging
-* update icon (pain, view vertex controls)
+
+### 0.2.1 or so
+* Drag and drop .mmp file on the .desktop
+* Deprecate TODO
 * Icon for OS X
 * Bundle (GStreamer) for OS X
-* Drag and drop .mmp file on the .desktop
-* Actually install the executable!
+* update some toolbar icons (pain, view vertex controls)
 
 ### 0.3
 * write to Vlad for syphon support
