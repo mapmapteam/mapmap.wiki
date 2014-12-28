@@ -1,20 +1,26 @@
 ## RoadMap
+
+## Done
+* bug with the keyboard shortcuts in the output window
+* fullscreen video test image/signal
+
 ## 0.2
-To be released soon.
+To be released today.
 
 * Update NEWS
 * Update README
 * Deprecate TODO
-* Bundle (GStreamer) for OS X
 * .desktop file on GNU/Linux
-* Icon for OS X
+* Icon for GNU/Linux
 * Debian packaging
 * update icon (pain, view vertex controls)
-* write to Vlad for syphon support
-* bug with the keyboard shortcuts in the output window
-* fullscreen video test image/signal
+* Icon for OS X
+* Bundle (GStreamer) for OS X
+* Drag and drop .mmp file on the .desktop
+* Actually install the executable!
 
 ### 0.3
+* write to Vlad for syphon support
 * Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.
 * Be able to zoom / scroll in the scene (port code to QGraphicsView?)
 * Resize / rotate shapes
