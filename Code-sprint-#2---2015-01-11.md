@@ -3,8 +3,10 @@
 * update OSC specs
 * icône OS X
 * tester la lecture de fichiers 720p
-* tenter de voir pourquoi certains codecs ne marchent pas sous OS X
 * sous OS X, le state saving de fenêtre pose problème
+
+# May do (today)
+* tenter de voir pourquoi certains codecs ne marchent pas sous OS X
 * plan crowdfunding
 * paquet MapMap pour Ubuntu 14.10
 * update site web bootstrap
