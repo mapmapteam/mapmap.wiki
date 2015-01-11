@@ -1,4 +1,13 @@
-# To to (today)
+# Version 0.3
+* Compiler, tester et benchmarquer pour plateformes embarquées 
+ - ODROID-XU3
+ - ODROID-C1
+ - Intel® Compute Stick (à évaluer)
+
+
+
+
+# To do (today)
 
 * update OSC specs
 * icône OS X
@@ -12,5 +21,4 @@
 * update site web bootstrap
 * regarder si les dépendances de MapMap sont sur Debian ARM
 * Évaluer le coût des Odroid: http://ameridroid.com/products/odroid-c1 (35$) http://ameridroid.com/products/odroid-xu3-lite (105$)
-
 
