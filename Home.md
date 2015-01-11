@@ -11,10 +11,3 @@
 * bug 1 vs 100% speed when choose tab mapping
 * see color in paint zone
 * bug always cursor?
-
-## Promotion and funding
-* crowdfunding for a code sprint (USA, Canada, France, Belgium, Switzerland)
-* train more artists (Booksprint, wiki on mapmap.info)
-* t-shirts
-* mapping kit (carboard shapes)
-* google summer of code 2015?
