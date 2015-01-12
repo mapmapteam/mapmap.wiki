@@ -43,6 +43,9 @@ To be released today.
 * camera support (V4L2) - see libcheese and toonloop
 * be able to change OSC port number
 * more shortcuts
+* Test MAPMAP with ODROID-XU3 and ODROID-C1
+* JXS Shaders
+* OSC Control of Jxs values
 
 ### 0.4 
 * groups of mappings (folders)
