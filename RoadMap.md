@@ -24,7 +24,7 @@ To be released today.
 * Bundle (GStreamer) for OS X
 * update some toolbar icons (pain, view vertex controls)
 
-### 0.3
+### 0.4
 * write to Vlad for syphon support
 * Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.
 * Be able to zoom / scroll in the scene (port code to QGraphicsView?)
@@ -47,7 +47,7 @@ To be released today.
 * JXS Shaders
 * OSC Control of Jxs values
 
-### 0.4 
+### 0.5
 * groups of mappings (folders)
 * player control for each movie paint
 * soft edge
