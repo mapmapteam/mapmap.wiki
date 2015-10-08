@@ -18,6 +18,7 @@
 * Transparency (100%)
 * Rename paints and mappings (100%)
 * Update look & feel (icons) (80%)
+* Support audio
 * Compatibility with: OSX 10.10
 
 ### 0.4
