@@ -1,30 +1,30 @@
 ## RoadMap
 
 ### 0.4
-* Drag and drop .mmp file on the .desktop
+* Compatibility with: OSX 10.10
 * Bundle (GStreamer) for OS X
 * Icon for OS X
+* uid starting at 1 (100%)
+* Drag and drop .mmp file on the .desktop
+* Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.
+* The model should have signals - all the signals are in the MainWindow for now
 * update some toolbar icons (pain, view vertex controls)
 * Transparency (100%)
 * Update look & feel (user experience document) (80%)
-* Support audio
-* Compatibility with: OSX 10.10
-* be able to rename mappings and paints
-* be able to change OSC port number
+* Be able to rename mappings and paints
+* Be able to change OSC port number
+* Add lock/solo/visible in the mappings list
+* Complete OSC coverage of properties and shapes
 
 ### 0.5
+* Support audio
 * Syphon support
-* Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.
 * Resize / rotate shapes
 * Copy / paste mappings
-* Maybe the model should have signals - all the signals are in the MainWindow for now.
 * shmsrc
 * Video seek
 * Compatibility with Windows 10
-* uid starting at 1
 * see video playing even when no mapping
-* add lock and solo in the mappings list
-* more OSC controls
 * camera support (V4L2) - see libcheese and toonloop
 * more shortcuts
 * Test MAPMAP with ODROID-XU3 and ODROID-C1
