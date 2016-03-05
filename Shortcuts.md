@@ -22,3 +22,4 @@
 | Delete Selected Paint/Mapping | 'X' |
 | Delete Selected Paint/Mapping | DEL |
 
+For some inspiration, see http://doc.qt.io/qt-5/qkeysequence.html#standard-shortcuts
