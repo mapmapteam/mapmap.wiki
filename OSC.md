@@ -31,9 +31,9 @@
 ## General
 ```
 /mapmap/quit                  Quit MapMap
-/mapmap/play                  Starts playback
-/mapmap/pause                 Stops playback
-/mapmap/rewind                Rewinds paints
+/mapmap/play                  Start playback
+/mapmap/pause                 Stop playback
+/mapmap/rewind                Rewind/reset
 ```
 
 # Suggested/debated
