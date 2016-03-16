@@ -46,10 +46,19 @@ OR
 /mapmap/paint/new/media s <uri>   Create new media paint with <uri>
 ```
 ## Potentially destructive
+Notice that /mapmap/quit *is* already destructive also, so...
+
 ```
 /mapmap/paint/delete i <id>       Delete paint <id> and all its mappings
 /mapmap/mapping/delete i <id>     Delete mapping <id>
 /mapmap/load s <filename>         Open file (might be dangerous: might break what we are doing)
+```
+
+## Playback
+```
+/mapmap/play
+/mapmap/pause
+/mapmap/rewind
 ```
 
 ## Reordering
