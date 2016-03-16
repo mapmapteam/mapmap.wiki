@@ -18,13 +18,6 @@
 /mapmap/paint/volume if <id> <volume>    Change audio volume of paint
 ```
 
-## Playback
-```
-/mapmap/play
-/mapmap/pause
-/mapmap/rewind
-```
-
 ## Mappings
 ```
 /mapmap/mapping/name is <id> <name>        Change name of mapping
@@ -35,9 +28,12 @@
 /mapmap/mapping/locked ii <id> <locked>    Change lock status of mapping
 ```
 
-## Operations
+## General
 ```
 /mapmap/quit                  Quit MapMap
+/mapmap/play                  Starts playback
+/mapmap/pause                 Stops playback
+/mapmap/rewind                Rewinds paints
 ```
 
 # Suggested/debated
