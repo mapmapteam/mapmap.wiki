@@ -18,6 +18,13 @@
 /mapmap/paint/volume if <id> <volume>    Change audio volume of paint
 ```
 
+## Playback
+```
+/mapmap/play
+/mapmap/pause
+/mapmap/rewind
+```
+
 ## Mappings
 ```
 /mapmap/mapping/name is <id> <name>        Change name of mapping
@@ -52,13 +59,6 @@ Notice that /mapmap/quit *is* already destructive also, so...
 /mapmap/paint/delete i <id>       Delete paint <id> and all its mappings
 /mapmap/mapping/delete i <id>     Delete mapping <id>
 /mapmap/load s <filename>         Open file (might be dangerous: might break what we are doing)
-```
-
-## Playback
-```
-/mapmap/play
-/mapmap/pause
-/mapmap/rewind
 ```
 
 ## Reordering
