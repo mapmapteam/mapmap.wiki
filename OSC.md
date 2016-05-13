@@ -17,6 +17,7 @@ Paints are numbered from 1 to N.
 /mapmap/paint/rate ,if <id> <rate>        Change rate (speed) of paint Range: [0,100]
 /mapmap/paint/uri ,is <id> <uri>          Change URI of paint. (eg. file:///home/example/example.mov)
 /mapmap/paint/volume ,if <id> <volume>    Change audio volume of paint. Range: [0,100]
+/mapmap/paint/rewind ,i <id>              Rewind paint
 ```
 
 ## Mappings
