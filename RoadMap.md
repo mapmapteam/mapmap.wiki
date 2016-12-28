@@ -7,6 +7,7 @@
 * Confirm dialog when deleting a mapping: https://github.com/mapmapteam/mapmap/issues/306
 * Maybe document supported video codecs within the app: https://github.com/mapmapteam/mapmap/issues/279
 * Update the language file: https://github.com/mapmapteam/mapmap/issues/219
+* Update NEWS and generate the changelog html file again with the script under scripts/
 
 ### 0.5
 * Compatibility with: OSX 10.10
