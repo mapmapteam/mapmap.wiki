@@ -1,12 +1,12 @@
 ## RoadMap
 
 ### Blockers for Release 0.5.0
-* Merge menus: https://github.com/mapmapteam/mapmap/issues/305
+* ~~Merge menus: https://github.com/mapmapteam/mapmap/issues/305~~
+* ~~Remove script that lists Git authors: https://github.com/mapmapteam/mapmap/issues/303~~
+* ~~Add OSC doc~~
 * Confirm dialog when deleting a mapping: https://github.com/mapmapteam/mapmap/issues/306
-* Remove script that lists Git authors: https://github.com/mapmapteam/mapmap/issues/303
 * Maybe document supported video codecs within the app: https://github.com/mapmapteam/mapmap/issues/279
 * Update the language file: https://github.com/mapmapteam/mapmap/issues/219
-
 
 ### 0.5
 * Compatibility with: OSX 10.10
