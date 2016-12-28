@@ -1,6 +1,13 @@
 ## RoadMap
 
-### 0.4
+### Blockers for Release 0.5.0
+* Merge menus: https://github.com/mapmapteam/mapmap/issues/305
+* Confirm dialog when deleting a mapping: https://github.com/mapmapteam/mapmap/issues/306
+* Remove script that lists Git authors: https://github.com/mapmapteam/mapmap/issues/303
+* Maybe document supported video codecs within the app: https://github.com/mapmapteam/mapmap/issues/279
+
+
+### 0.5
 * Compatibility with: OSX 10.10
 * Bundle (GStreamer) for OS X
 * Icon for OS X
@@ -16,7 +23,7 @@
 * Add lock/solo/visible in the mappings list
 * Complete OSC coverage of properties and shapes
 
-### 0.5
+### 0.6
 * Support audio
 * Syphon support
 * Resize / rotate shapes
