@@ -1,3 +1,4 @@
+# 2017-02-01
 * adduser aalex
 * usermod -aG sudo aalex
 * sudo ufw allow OpenSSH
