@@ -10,20 +10,20 @@
 * (wontfix) Confirm dialog when deleting a mapping: https://github.com/mapmapteam/mapmap/issues/306
 
 ### 0.5
-* Compatibility with: OSX 10.10
+* ~~Compatibility with: OSX 10.10~~
 * Bundle (GStreamer) for OS X
 * Icon for OS X
-* uid starting at 1 (100%)
+* ~~uid starting at 1 (100%)~~
 * Drag and drop .mmp file on the .desktop
-* Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.
+* ~~Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.~~
 * The model should have signals - all the signals are in the MainWindow for now
-* update some toolbar icons (pain, view vertex controls)
-* Transparency (100%)
-* Update look & feel (user experience document) (80%)
-* Be able to rename mappings and paints
-* Be able to change OSC port number
-* Add lock/solo/visible in the mappings list
-* Complete OSC coverage of properties and shapes
+* ~~update some toolbar icons (paint, view vertex controls)~~
+* ~~Transparency (100%)~~
+* ~~Update look & feel (user experience document) (80%)~~
+* ~~Be able to rename mappings and paints~~
+* ~~Be able to change OSC port number~~
+* ~~Add lock/solo/visible in the mappings list~~
+* ~~Complete OSC coverage of properties and shapes~~
 
 ### 0.6
 * Support audio
