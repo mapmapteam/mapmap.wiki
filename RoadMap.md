@@ -39,6 +39,7 @@
 * Test MAPMAP with ODROID-XU3 and ODROID-C1
 * JXS Shaders
 * OSC Control of Jxs values
+* Import vector file 
 
 ### 0.6
 * groups of mappings (folders)
