@@ -32,6 +32,7 @@ Set visibility status: `/mapmap/mapping/visible ,ii <id> <visible>`
 Set solo status: `/mapmap/mapping/solo ,ii <id> <solo>`  
 Set lock status: `/mapmap/mapping/locked ,ii <id> <locked>`  
 Adjust depth (layer order): `/mapmap/mapping/depth ,ii <id> <depth>`
+Change associated paint: `/mapmap/mapping/paintId ,if <id> <paintId>` (will not work if paint is not compatible to avoid errors)
 
 ## Regular expressions
 
