@@ -11,8 +11,6 @@
 
 ### 0.5
 * ~~Compatibility with: OSX 10.10~~
-* Bundle (GStreamer) for OS X
-* Icon for OS X
 * ~~uid starting at 1 (100%)~~
 * Drag and drop .mmp file on the .desktop
 * ~~Introduce properties (see QProperty) to automatize introspection for save/load and OSC controls.~~
@@ -26,25 +24,27 @@
 * ~~Complete OSC coverage of properties and shapes~~
 
 ### 0.6
-* Support audio
+* Bundle (GStreamer) for OS X
+* Icon for OS X
+* ~~Support audio~~
 * Syphon support
 * Resize / rotate shapes
 * Copy / paste mappings
-* shmsrc
 * Video seek
 * Compatibility with Windows 10
-* see video playing even when no mapping
-* camera support (V4L2) - see libcheese and toonloop
-* more shortcuts
+* Camera support (V4L2) - see libcheese and toonloop
+* More shortcuts
+* Import vector file 
+
+### 0.7
+* Shmsrc
+* Groups of mappings (folders)
+* Player control for each movie paint
+* Soft edge
+* See video playing even when no mapping
 * Test MAPMAP with ODROID-XU3 and ODROID-C1
 * JXS Shaders
 * OSC Control of Jxs values
-* Import vector file 
-
-### 0.6
-* groups of mappings (folders)
-* player control for each movie paint
-* soft edge
 
 ### 1.0
 Backward-compatibilty might be broken.
