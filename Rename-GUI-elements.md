@@ -64,3 +64,10 @@ Rename it to: (proposals)
 - Mesh Warping
 - Vertices Editor
 - Mesh Editor 
+
+
+## Alpha
+We could rename it so that it's easier to know that it's opacity.
+
+Rename it to: (proposals)
+- Opacity
