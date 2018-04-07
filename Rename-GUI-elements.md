@@ -64,22 +64,35 @@ Rename it to: (proposals)
 This is the shape of the final texture that the users will see in the real space.
 
 Rename it to: (proposals)
+
+- Output editor (agreed)
+- Output Preview
+- Canvas
 - Output
-- Output editor
+- Stage
 - Output shapes
 - Output layers
-- Canvas
-- Output Preview
 - Output Destination
+- Shaper
 
 ### Dimension
-This is to fine tune the rectangle mapping, so that the user can turn the rectangle into a mesh that has more control points (vertices) if needed. Also, the position of each vertex can be fine tuned in that property inspector.
+This is to fine tune the rectangle layer, so that the user can turn the rectangle into a mesh that has more control points (vertices) if needed. Also, the position of each vertex can be fine tuned in that property inspector.
 
 Rename it to: (proposals)
 - Mesh Warping
+- Mesh Layout
 - Vertices Editor
-- Mesh Editor 
+- Mesh Editor
+- Mesh Subdivisions
+- Grid Warp
+- Mesh
+- Mesh Vertices
 
+We should also change width and height:
+- Horizontally, Vertically
+- X grid, Y grid
+- X subdivisions, Y subdivisions
+- X vertices, Y vertices
 
 ## Alpha
 We could rename it so that it's easier to know that it's opacity.
