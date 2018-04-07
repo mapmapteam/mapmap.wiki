@@ -34,6 +34,8 @@ A mapping is a shape in the output window in which a video texture is displayed.
 
 Rename it to: (proposals)
 - Layers
+- Pages
+- Outputs
 
 ### Source
 This is the shape we select (crop) in the source video texture. That sub-texture can then displayed as a mapping on something in the real world.
@@ -52,9 +54,12 @@ This is the shape of the final texture that the users will see in the real space
 
 Rename it to: (proposals)
 - Output Preview
+- Output Destination
 
 ### Dimension
 This is to fine tune the rectangle mapping, so that the user can turn the rectangle into a mesh that has more control points (vertices) if needed. Also, the position of each vertex can be fine tuned in that property inspector.
 
 Rename it to: (proposals)
 - Mesh Warping
+- Vertices Editor
+- Mesh Editor 
