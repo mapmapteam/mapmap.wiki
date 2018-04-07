@@ -3,6 +3,9 @@ Discussion for the ticket #390 Rename in the GUI paint, mapping, source, destina
 ## Discussion
 Most of these terms are already explained in https://mapmapteam.github.io/ but here, we want to change those terms in the graphical user interface. Here is the list of terms we want to change and the proposals for each of them.
 
+NOTE: This is how the interface looks like *after* the current take at renaming things: ![](https://ibin.co/3xaCeXd4pNJV.png)
+
+
 ### Paint
 A Paint is an image or video that we use as a texture to display it in a mapping.
 
