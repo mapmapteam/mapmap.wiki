@@ -48,6 +48,7 @@ Rename it to: (proposals)
 - select
 - subarea
 - subtexture
+- staging 
 
 ### Destination
 This is the shape of the final texture that the users will see in the real space.
