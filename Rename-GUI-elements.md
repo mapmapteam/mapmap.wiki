@@ -79,16 +79,19 @@ Rename it to: (proposals)
 This is to fine tune the rectangle layer, so that the user can turn the rectangle into a mesh that has more control points (vertices) if needed. Also, the position of each vertex can be fine tuned in that property inspector.
 
 Rename it to: (proposals)
+- Mesh Subdivisions (agreed)
+- Subdivisions
 - Mesh Warping
 - Mesh Layout
 - Vertices Editor
+- Warping Grid
 - Mesh Editor
-- Mesh Subdivisions
 - Grid Warp
 - Mesh
 - Mesh Vertices
 
 We should also change width and height:
+- Horizontal, Vertical (agreed)
 - Horizontally, Vertically
 - X grid, Y grid
 - X subdivisions, Y subdivisions
