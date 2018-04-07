@@ -48,8 +48,8 @@ Rename it to: (proposals)
 This is the shape we select (crop) in the source video texture. That sub-texture can then displayed as a mapping on something in the real world.
 
 Rename it to: (proposals)
+- Input editor (agreed)
 - Input selection
-- Input editor
 - Source
 - Input
 - cropping
