@@ -15,6 +15,9 @@ Rename it to: (proposals)
 - Texture
 - Video file
 - Media file reader
+- Source File
+- Media Source
+
 
 ### Paint (in properties)
 In this context, a Paint is still an image or video that we use as a texture to display it in a mapping. But that is specifically for the property of a video player.
