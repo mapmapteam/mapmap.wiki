@@ -5,11 +5,15 @@ Most of these terms are already explained in https://mapmapteam.github.io/ but h
 
 NOTE: This is how the interface looks like *after* the current take at renaming things: ![](https://ibin.co/3xaCeXd4pNJV.png)
 
+### Paints
+- Library  (agreed)
 
 ### Paint
 A Paint is an image or video that we use as a texture to display it in a mapping.
 
 Rename it to: (proposals)
+- Source  (agreed)
+- Library Item
 - Media
 - Media source
 - Texture
@@ -18,12 +22,12 @@ Rename it to: (proposals)
 - Source File
 - Media Source
 
-
 ### Paint (in properties)
 In this context, a Paint is still an image or video that we use as a texture to display it in a mapping. But that is specifically for the property of a video player.
 
 Rename it to: (proposals)
-- Source
+- Source (agreed)
+- Library Item
 - Media player
 - Media source
 - Video player
@@ -33,14 +37,20 @@ Rename it to: (proposals)
 A mapping is a shape in the output window in which a video texture is displayed.
 
 Rename it to: (proposals)
-- Layers
+- Layers (agreed)
+- Slices
 - Pages
 - Outputs
+- Modifiers
+- Meshes
 
 ### Source
 This is the shape we select (crop) in the source video texture. That sub-texture can then displayed as a mapping on something in the real world.
 
 Rename it to: (proposals)
+- Input selection
+- Input editor
+- Source
 - Input
 - cropping
 - mask
@@ -54,6 +64,11 @@ Rename it to: (proposals)
 This is the shape of the final texture that the users will see in the real space.
 
 Rename it to: (proposals)
+- Output
+- Output editor
+- Output shapes
+- Output layers
+- Canvas
 - Output Preview
 - Output Destination
 
